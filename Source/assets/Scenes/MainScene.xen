@@ -1,0 +1,138 @@
+{
+  "UsedFiles": {
+    "Values": [
+      6,
+      16
+    ]
+  }
+}
+{
+  "Version": 1,
+  "GameObjects": {
+    "8671184015548022780": {
+      "Transform": {
+        "Values": {
+          "localPosition": {
+            "Values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "localRotationQuaternion": {
+            "Values": {
+              "x": -0.592559814453125,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.8055264353752136
+            }
+          },
+          "localScale": {
+            "Values": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        }
+      },
+      "Values": {
+        "name": "Root",
+        "active": true
+      },
+      "Children": [],
+      "Components": {
+        "16397070857769135181": {
+          "Type": "MeshRenderer",
+          "Values": {
+            "meshData": 6,
+            "materials": [
+              16
+            ],
+            "useAdvancedLighting": true
+          },
+          "Enabled": true
+        }
+      }
+    },
+    "15967923962369940215": {
+      "Transform": {
+        "Values": {
+          "localPosition": {
+            "Values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -1.5945450067520142
+            }
+          },
+          "localRotationQuaternion": {
+            "Values": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 1.0
+            }
+          },
+          "localScale": {
+            "Values": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          }
+        }
+      },
+      "Values": {
+        "name": "Camera",
+        "active": true
+      },
+      "Children": [],
+      "Components": {
+        "9410665207932602656": {
+          "Type": "Camera",
+          "Values": {
+            "projectionType": 0,
+            "fov": 60.0,
+            "projectionSize": 5.0,
+            "nearClippingPlane": 0.30000001192092896,
+            "farClippingPlane": 1000.0,
+            "useMultisampling": true
+          },
+          "Enabled": true
+        }
+      }
+    }
+  },
+  "Lighting": {
+    "Values": {
+      "skybox": 0,
+      "skyColor": {
+        "Values": {
+          "rgba": {
+            "Values": {
+              "r": 0.09803921729326248,
+              "g": 0.09803921729326248,
+              "b": 0.09803921729326248,
+              "a": 1.0
+            }
+          }
+        }
+      },
+      "isFogEnabled": false,
+      "fogStart": 10.0,
+      "fogEnd": 50.0,
+      "fogColor": {
+        "Values": {
+          "rgba": {
+            "Values": {
+              "r": 0.5960784554481506,
+              "g": 0.5960784554481506,
+              "b": 0.5960784554481506,
+              "a": 1.0
+            }
+          }
+        }
+      }
+    }
+  }
+}
